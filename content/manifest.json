@@ -1,14 +1,14 @@
 {
-  "version": "20261125T091900",
-  "generatedAt": "2026-11-25T09:19:00.008Z",
+  "version": "20261207T162649",
+  "generatedAt": "2026-12-07T16:26:49.743Z",
   "formats": {
     "originals": 2
   },
   "minApp": 1000010,
   "packages": {
     "bible/NTA.json": {
-      "hash": "d296ba95811e911c992039b4529f5d213bf3ca442ab0c16cf780d07b215399ef",
-      "size": 5008196
+      "hash": "6182400ac7f4538971d38c5ddcf00ac99862c8fe6fd3823d941657c72c47be58",
+      "size": 5009469
     },
     "bible/R27.json": {
       "hash": "c7a5df9dbf258f021cf0c8258aee20266c087a3fdb47524f429109987b5329f7",
@@ -99,16 +99,16 @@
       "size": 1500140
     },
     "originals/20.json": {
-      "hash": "2a6033b48960615ee5d27383c3928460daa4609d7106ee62792346b734163638",
-      "size": 540617
+      "hash": "b4bdc287c9ca04942f87bb4e3baa751fbfc2e44cc99d201ced3bc30e82aaf588",
+      "size": 540639
     },
     "originals/21.json": {
-      "hash": "14af2f63239fef4f2346c7d644756f5055e5683871a0fbddd49fd83cf8b1b4be",
-      "size": 200256
+      "hash": "e381fe0fd5f0c0e2f01b9b087047323a911b77cc8537c60c863efa32f1f7273c",
+      "size": 200258
     },
     "originals/22.json": {
-      "hash": "ff55057b364c37f3bad0c48c30fa8ebdc30dda78b03831577793b41ac9a69f98",
-      "size": 93020
+      "hash": "19ae48f9af200e49d7ab46afdc40125c1b12d28948ed66fbb281ab4c2aef9852",
+      "size": 93021
     },
     "originals/23.json": {
       "hash": "a0949a2dfc074a2740dd115d188be658e3c6b9c1cb426de4ccefe938c4c5802f",
@@ -179,12 +179,12 @@
       "size": 61050
     },
     "originals/40.json": {
-      "hash": "f392c5eb46891d769e194b52bb3c079b75bffd3bcdb2689239fe98f2eafe81c4",
+      "hash": "dfd1fd6a60b4ddbb485acd8625bc3adbc40ad0fe6cb4db42cd66d04da29c3a11",
       "size": 1064424
     },
     "originals/41.json": {
-      "hash": "e8b8e868fd68e8c004abb48855dc6b6e8b90da4329b3f111c7206820d6b3eb7f",
-      "size": 660959
+      "hash": "c8293fa47be7f04a4c44b1ca3de44476a3059a245e7825147c8b317db2d68d6b",
+      "size": 660958
     },
     "originals/42.json": {
       "hash": "02cefc56e8b093939703fc7a171c4c2c800712e5bbbae6e51bf81329298c233d",
