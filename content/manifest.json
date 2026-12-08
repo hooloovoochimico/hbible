@@ -1,14 +1,14 @@
 {
-  "version": "20261207T162649",
-  "generatedAt": "2026-12-07T16:26:49.743Z",
+  "version": "20261208T093314",
+  "generatedAt": "2026-12-08T09:33:14.813Z",
   "formats": {
     "originals": 2
   },
   "minApp": 1000010,
   "packages": {
     "bible/NTA.json": {
-      "hash": "6182400ac7f4538971d38c5ddcf00ac99862c8fe6fd3823d941657c72c47be58",
-      "size": 5009469
+      "hash": "64eabab7b38dba0c8eb2e001d69122cc3657144e398409c7d8e50d7b05497d87",
+      "size": 5009460
     },
     "bible/R27.json": {
       "hash": "c7a5df9dbf258f021cf0c8258aee20266c087a3fdb47524f429109987b5329f7",
@@ -103,8 +103,8 @@
       "size": 540639
     },
     "originals/21.json": {
-      "hash": "e381fe0fd5f0c0e2f01b9b087047323a911b77cc8537c60c863efa32f1f7273c",
-      "size": 200258
+      "hash": "8eb55669896ee2a4f62b1786f988920b8bb1feb49c7a49d0b718bd40bdc6af2c",
+      "size": 200259
     },
     "originals/22.json": {
       "hash": "19ae48f9af200e49d7ab46afdc40125c1b12d28948ed66fbb281ab4c2aef9852",
