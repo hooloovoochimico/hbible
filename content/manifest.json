@@ -1,6 +1,6 @@
 {
-  "version": "20261230T081343",
-  "generatedAt": "2026-12-30T08:13:43.991Z",
+  "version": "20261230T083659",
+  "generatedAt": "2026-12-30T08:36:59.146Z",
   "formats": {
     "originals": 2
   },
@@ -295,8 +295,8 @@
       "size": 3703331
     },
     "book_info.json": {
-      "hash": "efa218ecb8b64fd7ca2d0b29f0ff5ee448a8fdc7c44ea7550b6edc1f65b4d2ae",
-      "size": 371711
+      "hash": "6a40ec98c00988554091ed1ea26e5a586e2c086b84ed33e745aa5e1474dde70d",
+      "size": 373618
     },
     "first_aid.json": {
       "hash": "b61460bdce0bfa1d16f73db4c685a82c3b50f48c87d415ab2da378537628bd66",
