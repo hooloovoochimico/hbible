@@ -1,14 +1,14 @@
 {
-  "version": "20261229T163551",
-  "generatedAt": "2026-12-29T16:35:51.058Z",
+  "version": "20261230T081343",
+  "generatedAt": "2026-12-30T08:13:43.991Z",
   "formats": {
     "originals": 2
   },
   "minApp": 1000010,
   "packages": {
     "bible/NTA.json": {
-      "hash": "55548ce0934d1076d2bac21f3dbfbfdb386282b36bad5711305dea534ae0dc74",
-      "size": 5009474
+      "hash": "7adaa321f3806493084656cc0c2394d2794704870a702e14c3eee95a47f8f33f",
+      "size": 5009873
     },
     "bible/R27.json": {
       "hash": "c7a5df9dbf258f021cf0c8258aee20266c087a3fdb47524f429109987b5329f7",
@@ -31,12 +31,12 @@
       "size": 1149766
     },
     "originals/03.json": {
-      "hash": "7749778444888684c0fd82537d9995a7c2bb54ea0074fee074a16e0bc97d73d2",
-      "size": 828126
+      "hash": "9615932c7886115c3fdc472787afbdb1867c8530eb67a0e341c54d23b386e75c",
+      "size": 828128
     },
     "originals/04.json": {
-      "hash": "675c11503053e32644864a7890ab185ca0701767c4eb7f39a04888d6cb6552b8",
-      "size": 1154873
+      "hash": "31da79015f2b61bff8acaed6267988ffbb97f14fddc43bfecb7ae196c31df256",
+      "size": 1154874
     },
     "originals/05.json": {
       "hash": "2a22849be19e58c88edc3ab915a6f24af0e05bfa715b550af9ef0d7054264c65",
@@ -47,7 +47,7 @@
       "size": 689514
     },
     "originals/07.json": {
-      "hash": "e14b53e0a07f665f3132ecc58fee3ec0816ec59cbf784ac5695bbe1b2c5f1aa4",
+      "hash": "7c67bf37181719cf426dc7c03abc1300aea03ba0f3730499a64bf139ebe23107",
       "size": 671970
     },
     "originals/08.json": {
@@ -75,8 +75,8 @@
       "size": 766609
     },
     "originals/14.json": {
-      "hash": "22987b4e404b9b161320f9b6b6d331850a9583f0516c197070d21c4eda4b3c2c",
-      "size": 928285
+      "hash": "c7d9d6ff2d65dc42d7741b7e0d01deb9b354e86095ee00ba35cf0e1ec2178358",
+      "size": 928286
     },
     "originals/15.json": {
       "hash": "42b5230e1a7c9c5737052f03d134fbf2f7f9a9362c4fa6fc66f09af7b2b467b8",
@@ -123,8 +123,8 @@
       "size": 117210
     },
     "originals/26.json": {
-      "hash": "ba75b8931f302acbb009aa24ee929b487094be43d8a3302be2a3b89e2341f3a3",
-      "size": 1328023
+      "hash": "b3a9e8c1ec5429b57fc7ba5c7d496764d1e93e726d449bc717a326952b102504",
+      "size": 1328024
     },
     "originals/27.json": {
       "hash": "e8312142e2879a8e1bb7877f2f8370c3c782b27a5547c2bb31c392c3684eece0",
@@ -171,11 +171,11 @@
       "size": 40646
     },
     "originals/38.json": {
-      "hash": "dc72cf226f891abeb5620dd101c25fe6f5b23c3ed54ac101901edb714e0c1007",
+      "hash": "8418ad0ee310dea6481e5d5dcab24b6a45db0a2758f2b9228fdbeacde90aa45a",
       "size": 217252
     },
     "originals/39.json": {
-      "hash": "e7f68a0337f139e11b4cb97ae4f1e46fd106f8091dc425162724554a3f46e3f1",
+      "hash": "04500d6a9dec2e842a35b8eb33467bc9a455be21ea61014718a983b761b1bfd4",
       "size": 61050
     },
     "originals/40.json": {
@@ -191,7 +191,7 @@
       "size": 1137322
     },
     "originals/43.json": {
-      "hash": "8cad7d81087c5d082878948c982c3b738a9b0659bac475bfb153b20c5f8ecf17",
+      "hash": "06d6afdbad12249abfa498c400f4946776ec3039a7302d28936f2155420269fa",
       "size": 879225
     },
     "originals/44.json": {
